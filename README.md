@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Queen Keino Pala 👋
 
-<!--
-**queenkeino-star/queenkeino-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mahasiswi D3 Rekayasa Perangkat Lunak Aplikasi, Fakultas Ilmu Terapan, Telkom University, serta Sekretaris di Chevalier Laboratory dan aktif dalam manajemen operasional kegiatan kampus.
 
-Here are some ideas to get you started:
+Saya memiliki ketertarikan kuat pada pengelolaan data, dokumentasi sistem terstruktur, dan pengembangan aplikasi web, dengan target karier sebagai Junior Data Analyst / System Analyst serta rencana studi lanjut dan beasiswa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Backend & Web: PHP, Laravel, Java
+- **Databases: MySQL, PostgreSQL, MongoDB
+- **Tools & Workflow: Git, GitHub, VS Code, Laragon, NetBeans, Figma, RabbitMQ
+
+### 🔗 Connect With Me
+- **LinkedIn:** [Queen Keino Pala](https://www.linkedin.com/in/queen-keino-pala-3b0831377?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
